@@ -1,8 +1,8 @@
 Welcome to the Grease Munchy wiki!
 
 [Grease Munchy live]()
-* [MVP List]()
-* [Database Schema]()
-* [Routes]()
-* [Sample State]()
-* [Component Hierarchy with Wireframes]()
+* [MVP List](mvp-list)
+* [Database Schema](database-schema)
+* [Routes](routes)
+* [Sample State](sample-state)
+* [Component Hierarchy with Wireframes](component-hierarchy)
