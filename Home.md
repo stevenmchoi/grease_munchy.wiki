@@ -1,5 +1,5 @@
 Welcome to the Grease Munchy wiki!
-
+# **Grease Munchy Proposal**
 [Grease Munchy live]()
 * [MVP List](mvp-list)
 * [Database Schema](database-schema)
