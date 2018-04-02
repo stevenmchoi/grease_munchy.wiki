@@ -15,13 +15,15 @@
   * `SessionButtonContainer`
 
 ## Footer
-  * `ConnectionContainer`
-    * `SocialMediaContainer`
-    * `EmailSubscription`
-    * `BlogArticle`
-  * `SiteMapContainer`
-  * `MobileAppContainer`
+* `ConnectionContainer`
+  * `SocialMediaContainer`
+  * `EmailSubscription`
+  * `BlogArticle`
+* `SiteMapContainer`
+* `MobileAppContainer`
 
 **Note**: All other components are rendered inside of `MainPage`
 
-## MainPage
+## SessionForm
+* `SessionFormContainer`
+  *`SessionForm`
