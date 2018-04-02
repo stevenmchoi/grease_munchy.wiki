@@ -2,7 +2,7 @@
 ## Functional Components
 * `Root`
   * `App`
-    * `NavBar`(#navbar)
+    * [`NavBar`](#navbar)
     * `MainPage`
     * `Footer`
 
