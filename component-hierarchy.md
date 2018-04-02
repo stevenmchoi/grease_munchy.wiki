@@ -3,8 +3,8 @@
 * `Root`
   * `App`
     * [`NavBar`](#navbar)
-    * `MainPage`
-    * `Footer`
+    * [`MainPage`](#mainpage)
+    * [`Footer`](#footer)
 
 ## NavBar
 * `NavBar`
@@ -23,3 +23,5 @@
   * `MobileAppContainer`
 
 **Note**: All other components are rendered inside of `MainPage`
+
+## MainPage
