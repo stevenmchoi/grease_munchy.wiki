@@ -8,6 +8,8 @@
 
 ## NavBar
 * NavBar
-  * Logo
+  * Logo/Home Button
   * Navigation Buttons
-    * Logged Out Buttons
+    * Logged-Out Buttons
+    * Logged-In Buttons
+  * Log In/Sign Up Buttons
