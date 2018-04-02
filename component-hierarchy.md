@@ -3,13 +3,21 @@
 * Root
   * App
     * NavBar
-    * Main Page
+    * MainPage
     * Footer
 
 ## NavBar
 * NavBar
-  * Logo/Home Button
-  * Navigation Buttons
-    * Logged-Out Buttons
-    * Logged-In Buttons
-  * Log In/Sign Up Buttons
+  * Logo (HomeButton)
+  * NavigationButtonContainer
+    * LoggedOutButton
+    * LoggedInButton
+  * SessionButtonContainer
+
+## Footer
+  * ConnectionContainer
+    * SocialMediaContainer
+    * EmailSubscription
+    * BlogArticle
+  * SiteMapContainer
+  * MobileAppContainer
