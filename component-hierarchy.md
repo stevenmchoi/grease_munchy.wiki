@@ -12,6 +12,7 @@
   * `NavigationButtonContainer`
     * `LoggedOutButton`
     * `LoggedInButton`
+    * `MealPlanSignupButtonContainer`
   * `SessionButtonContainer`
 
 ## Footer
@@ -26,4 +27,11 @@
 
 ## SessionForm
 * `SessionFormContainer`
-  *`SessionForm`
+  * `SessionForm`
+    * `/login`
+    * `/signup`
+
+## MealPlanForm
+* `MealPlanFormContainer`
+  * `MealPlanForm`
+    * **Note**: show `MealPlanSignupButtonContainer` and hide footer here
