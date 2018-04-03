@@ -3,8 +3,8 @@
 Grease Munchy, a Blue Apron clone, is a meal kit service for fast food with a web application that allows users to view recipes for meals and create/manage a meal subscription.
 
 ### 1) Account creation/login
- * email & password
- * demo account
+ * Email & password
+ * Demo account
  * Adequate styling
  * Smooth, bug-free navigation
  * Seeded with info to demonstrate this feature
