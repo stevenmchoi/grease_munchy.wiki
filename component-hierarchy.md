@@ -36,10 +36,16 @@
   * `MealPlanForm`
     * **Note**: show `MealPlanSignupButtonContainer` and hide footer here
 
-## ManagePlanForm
-
-## RecipeIndex
+## ChoosePlanForm / ManagePlanForm "Pricing/Upcoming"
 
 ## RecipeSearchIndex
+* `RecipeSearchIndexContainer`
+  * `RecipeSearchBar`
+  * `RecipeIndexContainer`
+    * `RecipeIndex`
 
 ## RecipeShow
+
+## HomePage
+* `SplashContainer`
+  * `Splash`
