@@ -28,8 +28,8 @@
                 specialInstructions: ""
               },
               allergiesId: [],
-              // Each subarray is the set of weekly meals delivered. Shift every week.
-              // Empty array is a skipped delivery.
+              // Each subarray is the set of weekly meals delivered.
+              // Shift every week. Empty array is a skipped delivery.
               mealIds: [ [1, 3], [6, 12], [], [7, 9] ];
             },
           },
