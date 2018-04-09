@@ -1,6 +1,6 @@
 Welcome to the Grease Munchy wiki!
 # **Grease Munchy Proposal**
-[Grease Munchy live](https://grease-munchy-github.herokuapp.com/)
+[Grease Munchy live](https://grease-munchy.herokuapp.com)
 * [MVP List](mvp-list)
 * [Database Schema](database-schema)
 * [Routes](routes)
