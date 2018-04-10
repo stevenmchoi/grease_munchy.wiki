@@ -27,7 +27,7 @@
                 zipCode: "",
                 specialInstructions: ""
               },
-              allergiesId: [],
+              // allergiesId: [], // Maybe a bonus
               // Each subarray is the set of weekly meals delivered.
               // Shift every week. Empty array is a skipped delivery.
               mealIds: [ [1, 3], [6, 12], [], [7, 9] ];
@@ -38,12 +38,12 @@
           3: {
           }
         },
-        allergies: {
-          1: {
-          },
-          2: {
-          }
-        },
+        //allergies: {
+        //  1: {
+        //  },
+        //  2: {
+        //  }
+        //},
         meals: {
           1: {
             id: 1,
