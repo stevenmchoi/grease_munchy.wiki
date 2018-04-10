@@ -1,7 +1,10 @@
     {
-      // logged-in user
       errors: {
-        session: [] // with errors => ["Not logged in!"]
+        // logged-in user
+        session: []
+
+        // with errors:
+        session: ["Not logged in!"]
       },
       session: {
         currentUser: {
