@@ -1,16 +1,16 @@
     {
       errors: {
         // logged-in user
-        session: []
+        session: [],
 
         // with errors:
-        session: ["Not logged in!"]
+        session: ["Not logged in!"],
       },
       session: {
         currentUser: {
           id: 1,
-          username: 'user1'
-        }
+          username: 'user1',
+        },
       },
       entities: {
         users: {
@@ -18,42 +18,58 @@
             id: 1,
             username: user1,
             email: user1@user1,
-    //        address: {
-    //          addressLine1: "",
-    //          addressLine2: "",
-    //          city: "",
-    //          state: "",
-    //          zipCode: "",
-    //          specialInstructions: ""
-    //        },
-    //        allergiesId: [], // Maybe a bonus
-    //          Each subarray is the set of weekly meals delivered.
-    //          Shift every week. Empty array is a skipped delivery.
-              mealIds: [ [1, 3], [6, 12], [], [7, 9] ];
-            },
+    //      address: {       // bonus
+    //        addressLine1: "",
+    //        addressLine2: "",
+    //        city: "",
+    //        state: "",
+    //        zipCode: "",
+    //        specialInstructions: "",
+    //      },
+    //      allergiesId: [], // bonus
           },
           2: {
+            id: 2,
+            username: user2,
+            email: user2@user2,
           },
           3: {
+            id: 3,
+            username: user3,
+            email: user1@user3,
           }
         },
-        mealOrders: {
-        },
-        //allergies: {
-        //  1: {
-        //  },
-        //  2: {
-        //  }
-        //},
         meals: {
           1: {
             id: 1,
+            name: "Big Mac",
+            description: "Tasty!",
+            imageUrl: "<something>",
+            restaurant: "McDonald's"
           },
           2: {
           },
           3: {
-          }
-        }
+          },
+        },
+        mealOrders: { // [user_id, meal_id, date], unique: true
+          1: {
+            id: 1,
+            user_id: 2,
+            meal_id: 3,
+            date: <ex: {Date.parse("Sat").to_s}>, // "2018-04-14"
+          },
+          2: {
+          },
+          3: {
+          },
+        },
+    //  allergies: { // bonus
+    //    1: {
+    //    },
+    //    2: {
+    //    }
+    //  },
       },
       ui: {
         loading: true/false
