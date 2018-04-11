@@ -14,14 +14,14 @@
       },
       entities: {
         meals: {
-          1: { // if called, stored in state, like Pokedex
+          1: { // if 'show' called, stored in state, like Pokedex
             id: 1,
             name: "Big Mac",
             description: "Tasty!",
             imageUrl: "<something>",
             restaurant: "McDonald's",
           },
-          2: {
+          2: { // 'index' calls only these three attr for faster loading
             id: 2,
             name: "Large Fries",
             restaurant: "McDonald's",
