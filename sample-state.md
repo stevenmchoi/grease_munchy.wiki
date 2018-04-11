@@ -14,16 +14,22 @@
       },
       entities: {
         meals: {
-          1: {
+          1: { // if called, stored in state, like Pokedex
             id: 1,
             name: "Big Mac",
             description: "Tasty!",
             imageUrl: "<something>",
-            restaurant: "McDonald's"
+            restaurant: "McDonald's",
           },
           2: {
+            id: 2,
+            name: "Large Fries",
+            restaurant: "McDonald's",
           },
           3: {
+            id: 3,
+            name: "McFlurry",
+            restaurant: "McDonald's",
           },
         },
         mealOrders: { // [user_id, meal_id, date], unique: true
@@ -62,16 +68,16 @@
             id: 3,
             username: user3,
             email: user1@user3,
-          }
+          },
         },
     //  allergies: { // bonus
     //    1: {
     //    },
     //    2: {
-    //    }
+    //    },
     //  },
       },
       ui: {
-        loading: true/false
+        loading: true/false,
       },
     }
