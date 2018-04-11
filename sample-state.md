@@ -13,6 +13,31 @@
         },
       },
       entities: {
+        meals: {
+          1: {
+            id: 1,
+            name: "Big Mac",
+            description: "Tasty!",
+            imageUrl: "<something>",
+            restaurant: "McDonald's"
+          },
+          2: {
+          },
+          3: {
+          },
+        },
+        mealOrders: { // [user_id, meal_id, date], unique: true
+          1: {
+            id: 1,
+            user_id: 2,
+            meal_id: 3,
+            date: <ex: {Date.parse("Sat").to_s}>, // "2018-04-14"
+          },
+          2: {
+          },
+          3: {
+          },
+        },
         users: { // May not need; will have to see
           1: {
             id: 1,
@@ -38,31 +63,6 @@
             username: user3,
             email: user1@user3,
           }
-        },
-        meals: {
-          1: {
-            id: 1,
-            name: "Big Mac",
-            description: "Tasty!",
-            imageUrl: "<something>",
-            restaurant: "McDonald's"
-          },
-          2: {
-          },
-          3: {
-          },
-        },
-        mealOrders: { // [user_id, meal_id, date], unique: true
-          1: {
-            id: 1,
-            user_id: 2,
-            meal_id: 3,
-            date: <ex: {Date.parse("Sat").to_s}>, // "2018-04-14"
-          },
-          2: {
-          },
-          3: {
-          },
         },
     //  allergies: { // bonus
     //    1: {
