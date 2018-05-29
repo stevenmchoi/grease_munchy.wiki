@@ -12,10 +12,10 @@
 | column name  | data type | details                                    |
 |--------------|-----------|--------------------------------------------|
 | id           | integer   | not null, primary key                      |
-| name         | string    | not null, indexed, indexed with restaurant |
+| name         | string    | not null, indexed, unique with restaurant |
 | description  | text      |                                            |
 | imageUrl     | string    |                                            |
-| restaurant   | string    | not null, indexed, indexed with name       |
+| restaurant   | string    | not null, indexed, unique with name       |
 | instructions | string    | array: true                                |
 | servings     | integer   |                                            |
 | ingredients  | string    | array: true                                |
